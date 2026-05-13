@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Proj_Calculator</string>
+    <string name="payroll_calculator">Payroll Calculator</string>
+    <string name="net_pay_0_00">Net Pay: $0.00</string>
+    <string name="gross_pay_0_00">Gross Pay: $0.00</string>
+    <string name="calculate">Calculate</string>
+    <string name="hours_worked">Hours Worked</string>
+    <string name="hourly_rate">Hourly Rate</string>
+</resources>
